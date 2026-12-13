@@ -64,6 +64,10 @@ Used a YAML template to automatically create the load balancer, security groups,
 - Automating infrastructure using CloudFormation.
 - Understanding scalable and highly available AWS architectures.
 
+## Resource Cleanup
+
+After completing and testing all three deployments, I deleted the CloudFormation stack, terminated the Elastic Beanstalk environment, and removed the Part A Auto Scaling Group, Load Balancer, Target Group, and Launch Template. I also terminated all EC2 instances and deleted the EBS snapshots. The Elastic Beanstalk S3 bucket could not be deleted because AWS denied the delete request.
+
 ## AI Use Note
 
 AI tools were used to assist with explanations, troubleshooting, documentation, and improving project organization. All AWS deployments and testing were performed as part of the project.
