@@ -19,6 +19,7 @@ The application uses Apache on Amazon Linux 2023 and displays a basic webpage. E
 - **CloudFormation:** Creates infrastructure using YAML templates.
 - **CloudWatch:** Supports monitoring and alarms.
 
+
 ## Architecture Diagram
 
 The project uses a load-balanced architecture across two Availability Zones.
@@ -35,6 +36,7 @@ flowchart TB
     CF[CloudFormation] -. Creates infrastructure .-> ALB
     CF -. Creates infrastructure .-> ASG
 ```
+
 
 ## Deployment Methods
 
